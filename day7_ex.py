@@ -1,35 +1,3 @@
-# import json
-# from pathlib import Path
-# import numpy as np
-
-# csv_folder = Path("./sauvegarde/csv")
-# json_folder = Path("./sauvegarde/json")
-
-
-# def import_data():
-#     data_csv = []
-#     data_json = []
-
-#     if csv_folder.exists():
-#         for file in csv_folder.glob("*.csv"):
-#             tableau = np.genfromtxt(file, delimiter=",", skip_header=1)
-#             data_csv.append(tableau)
-
-#     if json_folder.exists():
-#         for file in json_folder.glob("*.json"):
-#             f = file.open("r", encoding="utf-8")
-#             data = json.load(f)
-#             f.close()
-#             data_json.append(data)
-
-#     return data_csv, data_json
-
-
-# json_data, csv_data = import_data()
-
-# print(f"json_data = {json_data}")
-# print(f"csv_data = {csv_data}")
-
 import json
 from pathlib import Path
 import numpy as np
